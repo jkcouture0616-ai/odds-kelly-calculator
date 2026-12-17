@@ -1,6 +1,6 @@
 {
-  "name": "Odds & Kelly Calculator",
-  "short_name": "Odds & Kelly",
+  "name": "JC's Bet Calculator",
+  "short_name": "JC's Bet Calculator",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -13,5 +13,6 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "description": "Odds conversion, quarter-Kelly bet sizing, and bonus hedge calculations."
 }
